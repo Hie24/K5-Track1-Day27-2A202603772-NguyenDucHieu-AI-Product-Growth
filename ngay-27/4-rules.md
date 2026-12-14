@@ -1,49 +1,42 @@
 # Trạm 4 · Luật xử lý
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+Kiểm tra luật từ 1 đến 5 khi họp vận hành. Nếu nhiều luật đủ điều kiện, thực hiện luật có số nhỏ nhất trước. Luật dùng đúng cohort và kỳ đo của chỉ số. Với mẫu nhỏ, hành động giới hạn trong nhóm đã đo và có thể đảo ngược. Giữ riêng các trường hợp TTFV chưa quan sát xong.
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · L1 ⏹
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+- NẾU: L1 > 14 ngày.
+- TRONG: 1 kỳ chốt tháng của nhóm khách mới, với ít nhất 1 khách đã đạt giá trị lần đầu.
+- THÌ: Dừng các yêu cầu tuỳ biến chưa cam kết của nhóm onboarding bị chậm và đặt lịch với người phụ trách phía khách để chạy một cuộc họp thật, xác nhận và chia sẻ biên bản trong tuần kế tiếp.
+- KHÔNG THÌ: Không giảm giá hợp đồng để bù việc khách chưa nhận được kết quả.
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 2 · O1 ⏹
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: O1 > 30.000đ/ghế hoạt động/tháng.
+- TRONG: 1 tháng đã chốt chi phí, có dữ liệu ghép được với ghế hoạt động.
+- THÌ: Tắt lượt tạo lại biên bản tự động ngoài yêu cầu trong nhóm có chi phí cao, giữ lượt tạo đầu và lượt người dùng yêu cầu.
+- KHÔNG THÌ: Không hạ chất lượng biên bản cho toàn bộ khách để bù chi phí của nhóm dùng nặng.
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · O2
 
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: O2 > 24 giờ/khách.
+- TRONG: 1 tháng, trên ít nhất 1 lần bàn giao đã có bảng công.
+- THÌ: Chuẩn hoá triển khai mới theo checklist cấp ghế, quyền truy cập và mẫu biên bản, phân công một kỹ sư ghi giờ theo từng bước.
+- KHÔNG THÌ: Không nhận thêm tích hợp riêng miễn phí để dời mốc bàn giao.
+
+## Luật 4 · O3
+
+- NẾU: O3 > 19,5 tuần.
+- TRONG: 1 tháng chốt CRM với ít nhất 2 hợp đồng mới đã ký.
+- THÌ: Chốt điều kiện vào pilot với chủ ngân sách, kết quả cần nghiệm thu và ngày ra quyết định bằng văn bản.
+- KHÔNG THÌ: Không giảm giá để thay cho cam kết của người có quyền ký.
+
+## Luật 5 · G1
+
+- NẾU: G1 > 12 tháng hoặc lãi gộp không dương.
+- TRONG: 1 tháng chốt cohort có ít nhất 1 hợp đồng mới và đủ doanh thu, CAC, công triển khai cùng chi phí AI.
+- THÌ: Đặt trần CAC cho báo giá mới bằng 12 lần lãi gộp tháng trừ chi phí triển khai và chuyển báo giá vượt trần về gói triển khai chuẩn.
+- KHÔNG THÌ: Không tính tiền trả trước hoặc kỳ gia hạn chưa ký như lãi gộp để làm đẹp hoàn vốn.
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi rút ngắn L1, không để chi phí AI O1 vượt 30.000đ/ghế hoạt động/tháng. Nếu vượt, bỏ bước chạy AI lặp ngoài yêu cầu và giữ lần tạo biên bản thật đầu tiên.
