@@ -98,7 +98,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 - Họ và tên: Nguyễn Đức Hiếu
 - Mã học viên: 2A202603772
-- Lớp: K5 · Track 1
+- Lớp: K5-L3B · Track 1
 - Bài đã chọn: B · Harbor Docs
 
 | Trạm | Ở đâu |
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Time-to-first-value hiện 41 ngày, ĐỎ.
+- Luật chạy đầu tiên: Luật 1 ⏹ vì cả 5 pilot đã đạt giá trị đều mất hơn 14 ngày và P6 vẫn chưa có biên bản dùng thật sau 46 ngày.
+- Tôi sẽ KHÔNG: Giảm giá hợp đồng để bù onboarding chậm, kể cả khi trung vị đã lên 41 ngày.
