@@ -98,7 +98,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 - Họ và tên: Nguyễn Đức Hiếu
 - Mã học viên: 2A202603772
-- Lớp: K5-L3B · Track 1
+- Lớp: K5-L3 · Track 1
 - Bài đã chọn: B · Harbor Docs
 
 | Trạm | Ở đâu |
